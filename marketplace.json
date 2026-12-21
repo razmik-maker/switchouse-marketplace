@@ -1,0 +1,23 @@
+{
+  "$schema": "https://getbb.app/schemas/marketplace.schema.json",
+  "schemaVersion": 1,
+  "name": "switchouse",
+  "displayName": "Switchouse",
+  "description": "Плагины Switchouse для bb",
+  "plugins": [
+    {
+      "id": "switchouse-tasks",
+      "displayName": "Switchouse Tasks",
+      "description": "Доска задач с чек-листами, ответственными и историей изменений. Принимайте приглашения в отдельные карточки.",
+      "icon": { "url": "./tasks.svg" },
+      "tags": ["tasks", "kanban"],
+      "author": { "name": "Switchouse" },
+      "source": {
+        "git": {
+          "url": "https://github.com/razmik-maker/switchouse-marketplace.git",
+          "range": ">=0.12.3"
+        }
+      }
+    }
+  ]
+}
